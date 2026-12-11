@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.vue";
+
+@theme {
+        /* Mengubah background utama dashboard */
+        body, .content-wrapper {
+            background-color: #F9F9F8 !important;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Membuat Card menjadi lebih modern & rounded */
+        .card {
+            border: 1px solid #EAE6DF !important;
+            border-radius: 14px !important;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03) !important;
+            background-color: #FFFFFF;
+        }
+
+        /* Mempercantik Tabel */
+        .table th {
+            border-top: none;
+            font-weight: 600;
+            color: #6C757D;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Tombol Aksi yang Lebih Clean */
+        .btn {
+            border-radius: 8px !important;
+            font-weight: 500;
+            padding: 6px 14px;
+        }
+}
